@@ -27,13 +27,37 @@
     "family": "Inter"
   },
   "contextual": {
-    "options": ["copy", "view", "chatgpt", "claude"]
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude"
+    ]
   },
   "navigation": {
-    "pages": [
+    "tabs": [
       {
-        "group": "Getting started",
-        "pages": ["index"]
+        "tab": "Guide",
+        "groups": [
+          {
+            "group": "Getting started",
+            "pages": [
+              "index"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Coming soon",
+        "groups": [
+          {
+            "group": "Coming soon",
+            "pages": [
+              "coming-soon/overview",
+              "coming-soon/amazon-survey"
+            ]
+          }
+        ]
       }
     ]
   }
