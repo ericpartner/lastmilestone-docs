@@ -1,0 +1,40 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "LastMilestone",
+  "colors": {
+    "primary": "#C01B2B",
+    "light": "#EE2A3C",
+    "dark": "#0E1220"
+  },
+  "logo": {
+    "light": "/images/brand/lastmilestone-logo-light.png",
+    "dark": "/images/brand/lastmilestone-logo-dark.png",
+    "href": "https://lastmilestone.ai"
+  },
+  "favicon": "/images/brand/lastmilestone-favicon.png",
+  "appearance": {
+    "default": "light",
+    "strict": false
+  },
+  "background": {
+    "color": {
+      "light": "#FFFFFF",
+      "dark": "#0E1220"
+    }
+  },
+  "fonts": {
+    "family": "Inter"
+  },
+  "contextual": {
+    "options": ["copy", "view", "chatgpt", "claude"]
+  },
+  "navigation": {
+    "pages": [
+      {
+        "group": "Getting started",
+        "pages": ["index"]
+      }
+    ]
+  }
+}
